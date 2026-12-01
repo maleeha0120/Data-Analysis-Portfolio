@@ -1,11 +1,10 @@
 # My Data Analysis Portfolio
-## Project 1: Housing Prices Analysis - Python + PowerBI
-Merged 6 city-level CSV files (Bangalore, Chennai, Delhi, Hyderabad, Kolkata, Mumbai) into a single dataframe
-Added 'city' column for cross-city analysis
-Handled '9 = not mentioned' values by converting to NaN and treating separately
-Cleaned price and area columns for numeric analysis
-Built Power BI dashboard showing price distribution by city, property type, and amenities
-Code: [Project 1](./1-Housing-Prices-Analysis)
+## [Project 1: Housing Prices Analysis - Python + PowerBI](./1-Housing-Prices-Analysis)
+- Merged 6 city-level CSV files (Bangalore, Chennai, Delhi, Hyderabad, Kolkata, Mumbai) into a single dataframe
+- Added 'city' column for cross-city analysis
+- Handled '9 = not mentioned' values by converting to NaN and treating separately
+- Cleaned price and area columns for numeric analysis
+- Built Power BI dashboard showing price distribution by city, property type, and amenities
 Live Dashboard: 
 
 ## Project 2: Crop Production in India - Analysis - PowerBI
